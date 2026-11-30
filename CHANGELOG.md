@@ -19,3 +19,5 @@
 - 2026-11-26 เพิ่มคำสั่ง "Feedback: ..." (response-format ข้อ 6): ปัญหาในโค้ด → หาสาเหตุ+แก้ · ข้อติระบบ → จดลง feedback.md, "รวม feedback" เพื่อปรับกฎทีเดียว
 - 2026-11-26 แยกประวัติอัปเดตของ template ออกจาก log.md มาไว้ CHANGELOG.md (log.md เป็นของผู้ใช้ จะได้ git pull ไม่ชน) + GUIDE หัวข้อ "อัปเดตเป็นเวอร์ชันใหม่"
 - 2026-11-27 รูปแบบคำตอบ v3 (Markdown UI): 5 แม่แบบ คำตอบแรก / ทีละขั้น / ตรวจโค้ด / จบงาน / Feedback ใช้ `###` + emoji ชุดเดียว, checklist `- [ ]`, ผลตรวจ PASS / FAIL / WARNING, ปิดท้าย ➡️ NEXT ACTION (แทนแบบ v2 ● ☐ ▶ ☒) ยังเก็บ Change 4 ส่วนและคำสั่งพิมพ์เดิม · ไม่ใช้ Claude Code Output Style เพราะ AI ตัวอื่นอ่านไม่ได้และกิน token ทุกข้อความ
+
+- 2026-11-30 เพิ่ม **โหมดเรียนรู้ (University Mode)**: `_rules/university-mode.md` + `growth/university/transcript.md` (วงจรเรียนมหาลัย 6 ขั้น: สำนักทะเบียน → ห้องสอบสัมภาษณ์วัดระดับทีละข้อ → Syllabus → Interactive Lecture → Lab/Homework → Final Exam → ตัดเกรด A–F พร้อม Academic Campus UI แยกจากโหมดงาน) และอัปเดต `AGENTS.md` เป็น 3 โหมด (`โหมดงาน` / `โหมดด่วน` / `โหมดเรียนรู้`)

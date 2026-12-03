@@ -11,3 +11,6 @@ Thumbs.db
 desktop.ini
 node_modules/
 *.log
+
+# ข้อความชั่วคราวของ read-aloud
+.speak.txt

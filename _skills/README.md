@@ -12,6 +12,7 @@
 | [mentor-mode](mentor-mode/SKILL.md) | เสนอการแก้โค้ดแบบ Before / After(diff) / After(อธิบาย) / After(copy) ไม่แก้เอง | ✅ | ✅ |
 | [handoff](handoff/SKILL.md) | ส่ง/รับไม้ต่องานข้าม AI เมื่อสลับโปรแกรมหรือ token ใกล้หมด | ไม่จำเป็น | ✅ |
 | [grill-choice](grill-choice/SKILL.md) | ซักแผนงานทีละข้อแบบมีตัวเลือกจนเข้าใจตรงกัน | ✅ | ✅ |
+| [read-aloud](read-aloud/SKILL.md) | `เปิดเสียง` ให้เสียงไทยของ Windows อ่านข้อความ AI ตรงตัวทุกคำ (`speak.ps1`, WinRT Microsoft Pattara) | ✅ |
 | [vault-check](vault-check/check.js) | สคริปต์ Node ตรวจสุขภาพ vault (ลิงก์เสีย, status เก่าเกิน 7 วัน, handoff ค้าง, ไฟล์ยาว) | ✅ | ✅ |
 
 ---

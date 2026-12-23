@@ -63,12 +63,13 @@
 - มีหลายทาง ให้เสนอ Option A/B พร้อมบอกว่า **แนะนำทางไหน เพราะอะไร**
 - แยกให้ชัดว่าข้อไหน **ตรวจจากโค้ดจริงแล้ว** และข้อไหนเป็น **สมมติฐาน / รอยืนยัน**
 - ตรวจ security (auth, RBAC, IDOR, validation), transaction, race condition, edge case และ type consistency เสมอ
+- **แผนผังภาพประกอบ (Visual Infographic & Diagram — ใช้ได้ทุกโหมด):** เมื่อมีแผนผังซับซ้อน (Architecture, Data Flow, DB Schema/ER, วิเคราะห์โปรเจกต์ใหม่, ADR/Feature Spec หรือบทเรียนที่มีโครงสร้างระบบ) ให้สร้างภาพ Infographic ภาษาไทยที่สะอาดตา อ่านง่าย (เช่น ด้วย `image-generator`) เก็บไว้ที่ `<project>/assets/` (หรือ `growth/university/courses/<รหัสวิชา>/assets/` ในโหมดเรียนรู้) แล้วฝังด้วย Obsidian wikilink path เต็ม `![[<project>/assets/<file>]]` · **ห้ามสร้างพร่ำเพรื่อกับคำถามสั้นๆ** · **กรณี AI ตัวนั้นไม่มีเครื่องมือสร้างรูป** (เช่น Claude Code, Cursor, Codex) ให้ **Fallback เป็น `Mermaid` diagram** แทน และ **ห้ามวาดกล่อง ASCII (`┌─┐`) เด็ดขาด**
 
 ---
 
 ## 4. กติกาการเขียน vault
 
-- โครงสร้างทุกโปรเจกต์: `index.md`, `status.md`, `handoff.md` (มีเฉพาะตอนส่งไม้ต่อ), `core/` (architecture, tech-stack, database, rules), `features/`, `guides/` (คู่มือ Step by Step รายงาน ตาม `_templates/task-guide.md`), `decisions/`, `log.md`
+- โครงสร้างทุกโปรเจกต์: `index.md`, `status.md`, `handoff.md` (มีเฉพาะตอนส่งไม้ต่อ), `core/` (architecture, tech-stack, database, rules), `features/`, `guides/` (คู่มือ Step by Step รายงาน ตาม `_templates/task-guide.md`), `decisions/`, `assets/` (ภาพ Infographic / แผนผังประกอบเอกสาร), `log.md`
 - `status.md` ยาวไม่เกิน 1 หน้า งานที่เสร็จย้ายไป `log.md`
 - ไฟล์ฟีเจอร์ยาวเกิน ~15 KB ให้แยกเป็น `features/<ชื่อ>/index.md` (สรุป) + ไฟล์ย่อย
 - ใช้ wikilink ของ Obsidian ทุกลิงก์ภายใน vault และเขียน **path เต็มจาก root** เช่น `[[example-project/status]]` ห้าม `[[status]]` เพราะชื่อซ้ำหลายโปรเจกต์

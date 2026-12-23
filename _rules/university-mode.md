@@ -101,7 +101,7 @@
    - ตรวจการบ้านผ่าน → ติ๊ก `- [x]` ใน `growth/status.md` และอัปเดต `scores.md`
    - จบวิชา / ตัดเกรด → อัปเดต `scores.md`, คำนวณ GPAX ใหม่ใน `growth/university/transcript.md`, และเพิ่ม 1 บรรทัดใน `growth/log.md` (ถ้ามี)
 5. **ภาษาและการสื่อสาร:** ภาษาไทยเป็นกันเองแต่มีระบบเหมือนอาจารย์มหาลัยที่สอนเก่ง อธิบายเรื่องยากให้เห็นภาพ ใช้คำทับศัพท์เทคนิคตาม `AGENTS.md` ข้อ 0
-6. **แผนผังภาพประกอบ (Visual Infographic แทน ASCII text):** เมื่อเนื้อหามีแผนผัง Architecture, Data Flow, Sequence หรือการทำงานของระบบที่ซับซ้อน ให้สร้างรูปภาพ Infographic ภาษาไทยที่สะอาดตา อ่านง่าย (เช่น ด้วย `image-generator`) แทนการวาดกล่อง ASCII text พร้อมคัดลอกภาพเก็บไว้ใน `growth/university/courses/<รหัสวิชา>/assets/` และฝังลงใน `notes-lec-XX.md` ด้วย Obsidian wikilink (`![[...]]`) เพื่อเปิดทบทวนได้ชัดเจนเหมือนอ่านหนังสือเรียนจริง
+6. **แผนผังภาพประกอบ (Visual Infographic แทน ASCII text):** ยึดกฎกลางใน `AGENTS.md` หมวด 3 — เมื่อเนื้อหามีแผนผัง Architecture, Data Flow, Sequence หรือการทำงานของระบบที่ซับซ้อน ให้สร้างรูปภาพ Infographic ภาษาไทยที่สะอาดตา อ่านง่าย (เช่น ด้วย `image-generator`) เก็บไว้ใน `growth/university/courses/<รหัสวิชา>/assets/` และฝังลงใน `notes-lec-XX.md` ด้วย Obsidian wikilink (`![[...]]`) · กรณีเปิดด้วย AI ที่ไม่มีเครื่องมือสร้างรูปให้ **Fallback เป็น `Mermaid` diagram** แทน (ห้ามวาดกล่อง ASCII `┌─┐` เด็ดขาด)
 
 ---
 
